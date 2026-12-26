@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # 🔴 VANILLASCAPE
 
@@ -77,9 +76,13 @@ Independent meteorological technology and weather observation project.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vanillascape&show_icons=true&theme=dark&title_color=ff3333&icon_color=ff3333&border_color=8b0000)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vanillascape&theme=radical" width="100%" alt="Profile Details"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vanillascape&layout=compact&theme=dark&title_color=ff3333&border_color=8b0000)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vanillascape&theme=radical" width="49%" alt="Top Languages by Repository"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vanillascape&theme=radical" width="49%" alt="Top Languages by Commit"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vanillascape&theme=radical" width="49%" alt="GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vanillascape&theme=radical&utcOffset=1" width="49%" alt="Productive Time"/>
 
 </div>
 
